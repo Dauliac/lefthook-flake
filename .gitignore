@@ -1,0 +1,22 @@
+# Nix
+result
+result-*
+
+# Lefthook generated config
+lefthook.json
+.lefthook.json
+.lefthook-local/
+
+# Test workspace (created by scripts/run-tests.sh)
+.test-workspace/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
